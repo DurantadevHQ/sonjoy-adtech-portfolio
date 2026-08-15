@@ -1,135 +1,50 @@
-# Sonjoy Chandra Deb — AdTech & Programmatic Portfolio
+# Sonjoy Chandra Deb — AdTech & Programmatic Advertising Portfolio
 
-**Programmatic Advertising | AdTech | Customer Success | Campaign Operations | Audience & Measurement**
+**Programmatic Advertising | AdTech | Customer Success | Campaign Operations**
 
-Lisbon, Portugal
+This portfolio provides a concise overview of my experience across programmatic advertising, campaign operations, technical account management, client support, campaign troubleshooting, reporting, measurement and digital advertising.
 
-[LinkedIn](https://www.linkedin.com/in/sonjoy-chandra-deb/) · [AdTech Portfolio PDF](./Sonjoy_Chandra_Deb_AdTech_Portfolio.pdf)
+## Core Areas
 
----
-
-## About
-
-I work at the intersection of **programmatic advertising, campaign operations, technical account management and client support**, with experience across international digital advertising environments.
-
-My background combines hands-on campaign knowledge with the ability to investigate delivery, targeting, reporting and measurement issues and turn technical findings into practical actions for clients and internal teams.
-
-This portfolio highlights selected examples of my **AdTech experience, analytical approach and practical problem-solving work**.
-
----
-
-## Core AdTech Experience
-
-- Programmatic campaign operations
+- Programmatic Advertising
 - DV360
 - Campaign Manager 360
-- Campaign setup, QA and troubleshooting
-- Campaign delivery, pacing and optimization
-- Reporting and performance analysis
-- Audience targeting
-- Deal IDs and activation workflows
-- Client and agency support
-- Technical account management
-- Digital advertising operations
-- Google Ads and Meta Ads
-- GA4, GTM and BigQuery
+- Campaign Operations & QA
+- Technical Account Management
+- Client Support & Customer Success
+- Campaign Troubleshooting
+- Reporting & Measurement
+- Audience Targeting
+- Google Ads & Meta Ads
+- GA4, GTM & BigQuery
+- Data-driven Campaign Analysis
 
----
+## Experience
 
-## What I Bring to an AdTech Team
+My background includes international experience across programmatic advertising operations, technical account management, campaign coordination, QA, network support and digital advertising.
 
-### Client & Customer Success
+## Selected AdTech Work
 
-I combine technical campaign knowledge with a customer-focused approach — helping clients understand issues, identify opportunities and move from problems to practical solutions.
+### Campaign Operations & Troubleshooting
+Experience supporting campaign setup, QA, activation, pacing, delivery investigation, troubleshooting and reporting across digital advertising environments.
 
-### Programmatic Operations
+### Programmatic & Audience Activation
+Hands-on exposure to programmatic campaign workflows, audience targeting, Deal ID-related processes and campaign activation.
 
-Experience across the campaign lifecycle, including briefing, setup, QA, activation, delivery monitoring, troubleshooting, optimization and reporting.
+### Measurement & Analytics
+Experience using GA4, GTM, BigQuery and campaign reporting data to investigate performance, identify issues and support data-driven decisions.
 
-### Technical Problem Solving
+### AdTech & Fraud Analysis
+Public projects exploring campaign-log analysis, advertising transparency and fraud-related data workflows.
 
-Comfortable investigating campaign, tracking, delivery and reporting issues, coordinating with internal stakeholders and communicating findings clearly.
+## Portfolio
 
-### Data & Measurement
+[View the AdTech Portfolio PDF](./Sonjoy_Chandra_Deb_AdTech_Portfolio.pdf)
 
-Experience working with advertising and analytics data to identify patterns, explain performance and support better decisions.
-
----
-
-## Selected Portfolio Work
-
-### Campaign & AdTech Operations
-
-Examples of experience across:
-
-- Programmatic campaign execution
-- Campaign QA and troubleshooting
-- Delivery and pacing investigation
-- Reporting and performance analysis
-- Client support and issue resolution
-
-### Fraud Data Project
-
-A Python-based analytical project exploring campaign-log analysis and potential refund/fraud indicators.
-
-[View Fraud Data Project](https://github.com/DurantadevHQ/fraud-data-project)
-
-The project demonstrates practical use of **Python, structured campaign data and analytical thinking** to investigate advertising-related operational problems.
-
----
-
-## Technology
-
-**Programmatic & Advertising**
-
-DV360 · Campaign Manager 360 · Google Ads · Meta Ads
-
-**Analytics & Data**
-
-GA4 · Google Tag Manager · BigQuery · Looker Studio
-
-**Technical**
-
-Python · Data analysis · Campaign troubleshooting · QA
-
----
-
-## Professional Focus
-
-I am particularly interested in the evolution of digital advertising toward:
-
-- Privacy-first targeting
-- Tracking-free audience solutions
-- Measurement
-- Data-driven advertising
-- Programmatic activation
-- Customer success in AdTech
-
----
-
-## Professional Experience
-
-**DurantaDev**  
-Growth Lead & AdTech Solutions
-
-**This Play Media**  
-Programmatic Ad Operations Manager
-
-**LEVERnGEAR Ltd.**  
-Technical Account Manager
-
-**Widespace / Azerion**  
-Campaign Coordinator & QA / Network Support
-
----
-
-## Contact
-
-**Sonjoy Chandra Deb**  
-Lisbon, Portugal
+## Professional Profile
 
 [LinkedIn](https://www.linkedin.com/in/sonjoy-chandra-deb/)
 
 [GitHub](https://github.com/DurantadevHQ)
 
-[AdTech Portfolio PDF](./Sonjoy_Chandra_Deb_AdTech_Portfolio.pdf)
+[DurantaDev](https://www.durantadev.com/)
